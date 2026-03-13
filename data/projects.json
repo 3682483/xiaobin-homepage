@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "id": "project-1",
+      "name": "智能作业批改系统",
+      "description": "基于 AI 的自动化作业批改工具，支持多种题型，包括选择题、填空题和简单的主观题。能够快速给出评分和详细反馈，大幅提升教师批改效率。",
+      "techStack": ["Python", "OpenAI API", "Flask", "Vue.js"],
+      "github": "https://github.com/xiaobin/homework-ai",
+      "demo": "https://demo.example.com/homework-ai",
+      "image": "/assets/images/projects/project-1.jpg"
+    },
+    {
+      "id": "project-2",
+      "name": "在线编程学习平台",
+      "description": "一个互动式编程学习平台，支持 Python、JavaScript 等多种语言。包含在线代码编辑器、自动评测系统和学习进度追踪功能。",
+      "techStack": ["React", "Node.js", "MongoDB", "Docker"],
+      "github": "https://github.com/xiaobin/coding-platform",
+      "demo": "https://demo.example.com/coding-platform",
+      "image": "/assets/images/projects/project-2.jpg"
+    },
+    {
+      "id": "project-3",
+      "name": "教育知识图谱",
+      "description": "构建信息技术课程的知识图谱，可视化展示知识点之间的关联关系，帮助学生系统化学习，支持智能推荐学习路径。",
+      "techStack": ["Python", "Neo4j", "D3.js", "FastAPI"],
+      "github": "https://github.com/xiaobin/edu-knowledge-graph",
+      "demo": "https://demo.example.com/knowledge-graph",
+      "image": "/assets/images/projects/project-3.jpg"
+    },
+    {
+      "id": "project-4",
+      "name": "智能课程推荐引擎",
+      "description": "基于学生学习行为和兴趣，使用协同过滤和内容推荐算法，为学生推荐个性化的学习资源和课程路径。",
+      "techStack": ["Python", "Scikit-learn", "TensorFlow", "Redis"],
+      "github": "https://github.com/xiaobin/course-recommender",
+      "demo": "https://demo.example.com/course-recommender",
+      "image": "/assets/images/projects/project-4.jpg"
+    },
+    {
+      "id": "project-5",
+      "name": "虚拟实验室",
+      "description": "基于 Web 的虚拟实验室，让学生在浏览器中进行编程实验、网络配置模拟等操作，提供安全的实验环境。",
+      "techStack": ["React", "Three.js", "WebSocket", "Nginx"],
+      "github": "https://github.com/xiaobin/virtual-lab",
+      "demo": "https://demo.example.com/virtual-lab",
+      "image": "/assets/images/projects/project-5.jpg"
+    }
+  ]
+}

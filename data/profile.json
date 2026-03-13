@@ -1,0 +1,11 @@
+{
+  "name": "小彬",
+  "title": "教育技术从业人员",
+  "bio": "我是一名教育技术从业人员，专注于信息技术普及、数字化教育转型和编程开发。在过去的工作中，我帮助了大量学生和教师掌握信息技术，推动教育机构实现数字化升级。同时，我对 AI 前沿技术保持高度关注，积极探索 AI 在教育领域的应用实践。我相信，技术的力量可以让教育变得更加高效、有趣和普惠。",
+  "avatar": "/assets/images/avatar.jpg",
+  "location": "中国",
+  "social": {
+    "github": "https://github.com/xiaobin",
+    "email": "xiaobin@example.com"
+  }
+}

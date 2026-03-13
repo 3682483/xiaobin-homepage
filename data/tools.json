@@ -1,0 +1,108 @@
+{
+  "categories": [
+    {
+      "name": "写作辅助",
+      "items": [
+        {
+          "id": "tool-1",
+          "name": "ChatGPT",
+          "description": "强大的对话式 AI，适合内容创作、问答和文本生成。日常工作中最常用的 AI 工具，帮助快速生成教学材料和文案。",
+          "link": "https://chat.openai.com",
+          "pricing": "freemium"
+        },
+        {
+          "id": "tool-2",
+          "name": "Claude",
+          "description": "擅长长文本处理和复杂推理，适合撰写教学文档、研究报告和技术文章。上下文窗口大，能够处理大量资料。",
+          "link": "https://claude.ai",
+          "pricing": "freemium"
+        },
+        {
+          "id": "tool-3",
+          "name": "Notion AI",
+          "description": "集成在 Notion 中的 AI 助手，支持文档生成、总结和翻译。非常适合编写教学计划、课程大纲和会议记录。",
+          "link": "https://notion.so/product/ai",
+          "pricing": "paid"
+        }
+      ]
+    },
+    {
+      "name": "代码开发",
+      "items": [
+        {
+          "id": "tool-4",
+          "name": "GitHub Copilot",
+          "description": "AI 代码助手，支持多种编程语言，能够根据上下文自动补全代码。大幅提升编程效率，适合教学项目开发。",
+          "link": "https://github.com/features/copilot",
+          "pricing": "paid"
+        },
+        {
+          "id": "tool-5",
+          "name": "Cursor",
+          "description": "基于 AI 的代码编辑器，深度集成 GPT-4，支持智能代码生成和重构。适合快速原型开发和教学演示。",
+          "link": "https://cursor.sh",
+          "pricing": "freemium"
+        },
+        {
+          "id": "tool-6",
+          "name": "Replit",
+          "description": "在线编程环境，内置 AI 助手，支持多种语言。非常适合教学场景，学生无需配置环境即可开始编程。",
+          "link": "https://replit.com",
+          "pricing": "freemium"
+        }
+      ]
+    },
+    {
+      "name": "教学工具",
+      "items": [
+        {
+          "id": "tool-7",
+          "name": "Gamma",
+          "description": "AI 驱动的演示文稿生成工具，输入主题即可自动生成完整的 PPT。节省大量课件制作时间。",
+          "link": "https://gamma.app",
+          "pricing": "freemium"
+        },
+        {
+          "id": "tool-8",
+          "name": "Gradescope",
+          "description": "AI 辅助的作业和考试批改平台，支持多种题型。大幅提升批改效率，特别适合大班教学。",
+          "link": "https://gradescope.com",
+          "pricing": "paid"
+        },
+        {
+          "id": "tool-9",
+          "name": "Perplexity AI",
+          "description": "AI 搜索引擎，提供带来源引用的答案。非常适合查找教学资料和验证信息准确性。",
+          "link": "https://perplexity.ai",
+          "pricing": "freemium"
+        }
+      ]
+    },
+    {
+      "name": "多媒体创作",
+      "items": [
+        {
+          "id": "tool-10",
+          "name": "Midjourney",
+          "description": "AI 图像生成工具，通过文字描述生成高质量图片。非常适合制作教学素材和课件插图。",
+          "link": "https://midjourney.com",
+          "pricing": "paid"
+        },
+        {
+          "id": "tool-11",
+          "name": "Runway",
+          "description": "AI 视频编辑和生成工具，支持视频剪辑、特效和格式转换。适合制作教学视频和微课。",
+          "link": "https://runway.ml",
+          "pricing": "freemium"
+        },
+        {
+          "id": "tool-12",
+          "name": "Descript",
+          "description": "AI 驱动的音频和视频编辑工具，支持自动转录、配音和剪辑。非常适合制作教学录音和播客。",
+          "link": "https://descript.com",
+          "pricing": "freemium"
+        }
+      ]
+    }
+  ]
+}

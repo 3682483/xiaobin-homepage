@@ -1,0 +1,22 @@
+{
+  "methods": [
+    {
+      "type": "email",
+      "label": "电子邮箱",
+      "value": "xiaobin@example.com",
+      "link": "mailto:xiaobin@example.com"
+    },
+    {
+      "type": "github",
+      "label": "GitHub",
+      "value": "github.com/xiaobin",
+      "link": "https://github.com/xiaobin"
+    },
+    {
+      "type": "zhihu",
+      "label": "知乎",
+      "value": "知乎主页",
+      "link": "https://zhihu.com/people/xiaobin"
+    }
+  ]
+}

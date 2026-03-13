@@ -1,0 +1,23 @@
+# GitHub Pages Configuration
+
+# Theme (optional)
+theme: jekyll-theme-minimal
+
+# Site settings
+title: 小彬的个人主页
+description: 让教育与技术相遇，让 AI 赋能每一次学习
+author: 小彬
+
+# Markdown settings
+markdown: kramdown
+
+# Plugins (optional)
+plugins:
+  - jekyll-seo-tag
+
+# Exclude from processing
+exclude:
+  - README.md
+  - .gitignore
+  - package.json
+  - node_modules
