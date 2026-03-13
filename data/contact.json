@@ -3,8 +3,8 @@
     {
       "type": "email",
       "label": "电子邮箱",
-      "value": "xiaobin@example.com",
-      "link": "mailto:xiaobin@example.com"
+      "value": "xiaobin@qq.com",
+      "link": "mailto:xiaobin@qq.com"
     },
     {
       "type": "github",
